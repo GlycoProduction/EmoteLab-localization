@@ -42,6 +42,7 @@ dct_langs = {
     'tr': 'en',
     'sv': 'en',
     'sk': 'en',
+    'vi': 'en',
 }
 
 _AZURE_BATCH_SIZE = 1000  # Azure max array elements per request
