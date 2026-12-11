@@ -276,3 +276,8 @@ MainMenu.Settings.CustomTextureBackup.IntervalMinutes,Interval (minutes),Chu k�
 MainMenu.Settings.CustomTextureBackup.MaximumCopies,Maximum Copies,Số bản sao tối đa,False
 MainMenu.Settings.CustomTextureBackup.OpenBackupFolder,Open Backup Folder,Mở thư mục sao lưu,False
 MainMenu.Settings.CustomTextureBackup.ClearTextureCache,Clear Texture Cache,Xóa bộ nhớ đệm Texture,False
+MainMenu.Settings.Migrate.ProgressTitle,Migrating files,Di chuyển tệp,False
+MainMenu.Settings.Migrate.Result,"Copied: {0}; Skipped: {1};Failed: {2}.
+See the log for more details. You can also migrate the files manually by directly copying.","Đã sao chép: {0}; Bỏ qua: {1}; Thất bại: {2}. 
+Xem nhật ký để biết thêm chi tiết. Bạn cũng có thể di chuyển tệp thủ công bằng cách sao chép trực tiếp.",False
+MainMenu.Settings.Migrate.Abort,Migration was aborted. Nothing was copied. See the log for more details.,Việc di cư đã bị hủy bỏ. Không có gì được sao chép. Xem nhật ký để biết thêm chi tiết.,False
