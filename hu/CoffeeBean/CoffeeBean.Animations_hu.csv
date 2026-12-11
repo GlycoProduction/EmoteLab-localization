@@ -117,7 +117,6 @@ Trash Bin,Trash Bin,Szemeteskosár,False
 TrashTuber Idle,TrashTuber Idle,TrashTuber Idle,False
 TrashTuber Talk,TrashTuber Talk,TrashTuber Talk,False
 TrashTuber Yap,TrashTuber Yap,TrashTuber Yap,False
-Cheers,Cheers,Egészségére,False
 Dance 1,Dance 1,Tánc 1,False
 Dance (Caramelldansen),Dance (Caramelldansen),Tánc (Caramelldansen),False
 Dance (Helltaker),Dance (Helltaker),Tánc (Helltaker),False
@@ -238,3 +237,42 @@ Sick,Sick,Beteg,False
 Sick (Bed),Sick (Bed),Beteg (ágy),False
 Sweat (Wipe1),Sweat (Wipe1),Izzadság (Wipe1),False
 Sweat (Wipe2),Sweat (Wipe2),Izzadság (Wipe2),False
+Broom,Broom,Seprű,False
+Cheers (Beer),Cheers (Beer),Egészségedre (sör),False
+Cheers (Champagne),Cheers (Champagne),Egészségedre (pezsgő),False
+Clap 1,Clap 1,Taps 1,False
+Clap 2,Clap 2,Clap 2,False
+Clap 3,Clap 3,Clap 3,False
+Clean,Clean,Tiszta,False
+Cozy (Cup Idle),Cozy (Cup Idle),Kényelmes (Pohár Tétlen),False
+Cozy (Cup Talk),Cozy (Cup Talk),Cozy (Pohár beszélgetés),False
+Cozy (Cup Yap),Cozy (Cup Yap),Cozy (Cup Gap),False
+Cozy (Mug Idle),Cozy (Mug Idle),Kényelmes (bögre üres),False
+Cozy (Mug Talk),Cozy (Mug Talk),Cozy (Mug Talk),False
+Cozy (Mug Yap),Cozy (Mug Yap),Cozy (Mug Gap),False
+Cozy (Gingerbread),Cozy (Gingerbread),Cozy (mézeskalács),False
+Cozy (Mascot),Cozy (Mascot),Cozy (kabala),False
+Eat (Gingerbread),Eat (Gingerbread),Egyél (mézeskalács),False
+Gift 4,Gift 4,4. ajándék,False
+Gift 5,Gift 5,5. ajándék,False
+New Year (Banner),New Year (Banner),Újév (Banner),False
+Poor (Coin Purse 1),Poor (Coin Purse 1),Szegény (Pénztárca 1),False
+Poor (Coin Purse 2),Poor (Coin Purse 2),Szegény (Pénztárca 2),False
+Poor (Wallet 1),Poor (Wallet 1),Szegény (Pénztárca 1),False
+Poor (Wallet 2),Poor (Wallet 2),Szegény (Wallet 2),False
+Pray 1,Pray 1,Imádkozz 1,False
+Pray 2,Pray 2,Imádkozz 2,False
+Pray (Bless 1),Pray (Bless 1),Imádkozz (Áldás 1),False
+Pray (Bless 2),Pray (Bless 2),Imádkozz (Áldás 2),False
+Pray (Cry 1),Pray (Cry 1),Imádkozz (Sírás 1),False
+Pray (Cry 2),Pray (Cry 2),Imádkozz (Sírás 2),False
+Punch 1,Punch 1,Ütés 1,False
+Punch (Angry),Punch (Angry),Punch (dühös),False
+Punch (Yandere),Punch (Yandere),Punch (Yandere),False
+Rub (Mascot),Rub (Mascot),Rub (kabala),False
+Salute (Energetic),Salute (Energetic),Üdvözlet (energikus),False
+Salute (Serious),Salute (Serious),Tisztelgés (Komoly),False
+Salute (Slow),Salute (Slow),Tisztelgés (lassú),False
+Sparkler 1,Sparkler 1,Csillagszóró 1,False
+Stinky 1,Stinky 1,Büdös 1,False
+Stinky 2,Stinky 2,Büdös 2,False

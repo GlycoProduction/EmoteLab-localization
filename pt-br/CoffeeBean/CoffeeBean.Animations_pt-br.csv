@@ -117,7 +117,6 @@ Trash Bin,Trash Bin,Lixeira,False
 TrashTuber Idle,TrashTuber Idle,TrashTuber ocioso,False
 TrashTuber Talk,TrashTuber Talk,Conversa sobre TrashTuber,False
 TrashTuber Yap,TrashTuber Yap,TrashTuber Yap,False
-Cheers,Cheers,Saúde,False
 Dance 1,Dance 1,Dança 1,False
 Dance (Caramelldansen),Dance (Caramelldansen),Dança (Caramelldansen),False
 Dance (Helltaker),Dance (Helltaker),Dança (Helltaker),False
@@ -238,3 +237,42 @@ Sick,Sick,Doente,False
 Sick (Bed),Sick (Bed),Doente (Cama),False
 Sweat (Wipe1),Sweat (Wipe1),Suor (Limpeza1),False
 Sweat (Wipe2),Sweat (Wipe2),Suor (Wipe2),False
+Broom,Broom,Vassoura,False
+Cheers (Beer),Cheers (Beer),Cheers (cerveja),False
+Cheers (Champagne),Cheers (Champagne),Um brinde (champanhe),False
+Clap 1,Clap 1,Palmas 1,False
+Clap 2,Clap 2,Clap 2,False
+Clap 3,Clap 3,Palmas 3,False
+Clean,Clean,Limpo,False
+Cozy (Cup Idle),Cozy (Cup Idle),Aconchegante (Inatividade do Copo),False
+Cozy (Cup Talk),Cozy (Cup Talk),Aconchegante (Conversa sobre Taça),False
+Cozy (Cup Yap),Cozy (Cup Yap),Aconchegante (Copo Yap),False
+Cozy (Mug Idle),Cozy (Mug Idle),Aconchegante (Caneca Ociosa),False
+Cozy (Mug Talk),Cozy (Mug Talk),Aconchegante (Conversa de Caneca),False
+Cozy (Mug Yap),Cozy (Mug Yap),Aconchegante (Mug Yap),False
+Cozy (Gingerbread),Cozy (Gingerbread),Aconchegante (Gingerbread),False
+Cozy (Mascot),Cozy (Mascot),Cozy (mascote),False
+Eat (Gingerbread),Eat (Gingerbread),Comer (Gingerbread),False
+Gift 4,Gift 4,Presente 4,False
+Gift 5,Gift 5,Presente 5,False
+New Year (Banner),New Year (Banner),Ano Novo (Banner),False
+Poor (Coin Purse 1),Poor (Coin Purse 1),Pobre (Bolsa de Moedas 1),False
+Poor (Coin Purse 2),Poor (Coin Purse 2),Pobre (Bolsa de Moedas 2),False
+Poor (Wallet 1),Poor (Wallet 1),Pobre (Carteira 1),False
+Poor (Wallet 2),Poor (Wallet 2),Pobre (Carteira 2),False
+Pray 1,Pray 1,Orar 1,False
+Pray 2,Pray 2,Orar 2,False
+Pray (Bless 1),Pray (Bless 1),Reza (Abençoe 1),False
+Pray (Bless 2),Pray (Bless 2),Reza (Bend 2),False
+Pray (Cry 1),Pray (Cry 1),Reza (Choro 1),False
+Pray (Cry 2),Pray (Cry 2),Reza (Chora 2),False
+Punch 1,Punch 1,Punch 1,False
+Punch (Angry),Punch (Angry),Punch (Irritante),False
+Punch (Yandere),Punch (Yandere),Punch (Yandere),False
+Rub (Mascot),Rub (Mascot),Rub (mascote),False
+Salute (Energetic),Salute (Energetic),Salute (Energético),False
+Salute (Serious),Salute (Serious),Saudação (Séria),False
+Salute (Slow),Salute (Slow),Salute (Lento),False
+Sparkler 1,Sparkler 1,Sparkler 1,False
+Stinky 1,Stinky 1,Stinky 1,False
+Stinky 2,Stinky 2,Stinky 2,False

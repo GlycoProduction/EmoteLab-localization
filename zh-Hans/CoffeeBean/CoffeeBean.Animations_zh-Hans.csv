@@ -117,7 +117,6 @@ Trash Bin,Trash Bin,垃圾桶,True
 TrashTuber Idle,TrashTuber Idle,TrashTuber 闲置,True
 TrashTuber Talk,TrashTuber Talk,TrashTuber 说话,True
 TrashTuber Yap,TrashTuber Yap,TrashTuber 说教,True
-Cheers,Cheers,干杯,True
 Dance 1,Dance 1,跳舞 1,True
 Dance (Caramelldansen),Dance (Caramelldansen),跳舞(Caramelldansen),True
 Dance (Helltaker),Dance (Helltaker),跳舞(Helltaker),True
@@ -238,3 +237,42 @@ Sick,Sick,生病,True
 Sick (Bed),Sick (Bed),生病(床),True
 Sweat (Wipe1),Sweat (Wipe1),汗水(擦1),True
 Sweat (Wipe2),Sweat (Wipe2),汗水(擦2),True
+Broom,Broom,扫帚,False
+Cheers (Beer),Cheers (Beer),干杯（啤酒）,False
+Cheers (Champagne),Cheers (Champagne),干杯（香槟）,False
+Clap 1,Clap 1,拍手 1,False
+Clap 2,Clap 2,拍手 2,False
+Clap 3,Clap 3,拍手3,False
+Clean,Clean,干净,False
+Cozy (Cup Idle),Cozy (Cup Idle),舒适（杯子闲置）,False
+Cozy (Cup Talk),Cozy (Cup Talk),舒适（杯谈）,False
+Cozy (Cup Yap),Cozy (Cup Yap),舒适（雅浦杯）,False
+Cozy (Mug Idle),Cozy (Mug Idle),舒适（马克杯闲置）,False
+Cozy (Mug Talk),Cozy (Mug Talk),舒适（Mug Talk）,False
+Cozy (Mug Yap),Cozy (Mug Yap),舒适（Mug Yap）,False
+Cozy (Gingerbread),Cozy (Gingerbread),舒适（姜饼）,False
+Cozy (Mascot),Cozy (Mascot),Cozy（吉祥物）,False
+Eat (Gingerbread),Eat (Gingerbread),吃（姜饼）,False
+Gift 4,Gift 4,礼物4,False
+Gift 5,Gift 5,礼物 5,False
+New Year (Banner),New Year (Banner),新年（横幅）,False
+Poor (Coin Purse 1),Poor (Coin Purse 1),穷人（钱袋1）,False
+Poor (Coin Purse 2),Poor (Coin Purse 2),穷人（钱袋2）,False
+Poor (Wallet 1),Poor (Wallet 1),穷（钱包1）,False
+Poor (Wallet 2),Poor (Wallet 2),穷（钱包2）,False
+Pray 1,Pray 1,祷告1,False
+Pray 2,Pray 2,祈祷2,False
+Pray (Bless 1),Pray (Bless 1),祈祷（祝福1）,False
+Pray (Bless 2),Pray (Bless 2),祈祷（祝福2）,False
+Pray (Cry 1),Pray (Cry 1),祈祷（Cry 1）,False
+Pray (Cry 2),Pray (Cry 2),祈祷（Cry 2）,False
+Punch 1,Punch 1,拳头1,False
+Punch (Angry),Punch (Angry),拳击（愤怒）,False
+Punch (Yandere),Punch (Yandere),Punch（病娇）,False
+Rub (Mascot),Rub (Mascot),Rub（吉祥物）,False
+Salute (Energetic),Salute (Energetic),敬礼（充满活力）,False
+Salute (Serious),Salute (Serious),敬礼（严肃）,False
+Salute (Slow),Salute (Slow),敬礼（慢速）,False
+Sparkler 1,Sparkler 1,Sparkler 1,False
+Stinky 1,Stinky 1,臭1,False
+Stinky 2,Stinky 2,臭2,False

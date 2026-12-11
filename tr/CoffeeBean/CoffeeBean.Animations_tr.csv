@@ -117,7 +117,6 @@ Trash Bin,Trash Bin,Çöp Kutusu,True
 TrashTuber Idle,TrashTuber Idle,Çöp Tuber Sabit,True
 TrashTuber Talk,TrashTuber Talk,Çöp Tuber Konuş,True
 TrashTuber Yap,TrashTuber Yap,Çöp Tuber Boş Yap,True
-Cheers,Cheers,Şerefe,True
 Dance 1,Dance 1,Dans 1,True
 Dance (Caramelldansen),Dance (Caramelldansen),Dans (Caramelldansen),True
 Dance (Helltaker),Dance (Helltaker),Dans (Helltaker),True
@@ -238,3 +237,42 @@ Sick,Sick,Hasta,False
 Sick (Bed),Sick (Bed),Hasta (Yatak),False
 Sweat (Wipe1),Sweat (Wipe1),Ter (Wipe1),False
 Sweat (Wipe2),Sweat (Wipe2),Sweat (Wipe2),False
+Broom,Broom,Süpürge,False
+Cheers (Beer),Cheers (Beer),Şerefe (Bira),False
+Cheers (Champagne),Cheers (Champagne),Şerefe (Şampanya),False
+Clap 1,Clap 1,Alkış 1,False
+Clap 2,Clap 2,Alkış 2,False
+Clap 3,Clap 3,Alkış 3,False
+Clean,Clean,Temiz,False
+Cozy (Cup Idle),Cozy (Cup Idle),Rahat (Boşta Kalın),False
+Cozy (Cup Talk),Cozy (Cup Talk),Cozy (Cup Talk),False
+Cozy (Cup Yap),Cozy (Cup Yap),Cozy (Cup Gap),False
+Cozy (Mug Idle),Cozy (Mug Idle),Rahat (Kupa Boşta),False
+Cozy (Mug Talk),Cozy (Mug Talk),Cozy (Konuşma Konuşması),False
+Cozy (Mug Yap),Cozy (Mug Yap),Rahat (Cup Gap),False
+Cozy (Gingerbread),Cozy (Gingerbread),Rahat (Zencefilli Kurabiye),False
+Cozy (Mascot),Cozy (Mascot),Rahat (Maskot),False
+Eat (Gingerbread),Eat (Gingerbread),Yemek (Zencefilli Kurabiye),False
+Gift 4,Gift 4,Hediye 4,False
+Gift 5,Gift 5,Hediye 5,False
+New Year (Banner),New Year (Banner),Yeni Yıl (Afiş),False
+Poor (Coin Purse 1),Poor (Coin Purse 1),Poor (Bozuk Para 1),False
+Poor (Coin Purse 2),Poor (Coin Purse 2),Poor (Bozuk Para Kesesi 2),False
+Poor (Wallet 1),Poor (Wallet 1),Poor (Cüzdan 1),False
+Poor (Wallet 2),Poor (Wallet 2),Poor (Cüzdan 2),False
+Pray 1,Pray 1,Dua 1,False
+Pray 2,Pray 2,Dua 2,False
+Pray (Bless 1),Pray (Bless 1),Dua Et (Kutsama 1),False
+Pray (Bless 2),Pray (Bless 2),Dua Et (2'yi Kutsa),False
+Pray (Cry 1),Pray (Cry 1),Dua Et (Ağlama 1),False
+Pray (Cry 2),Pray (Cry 2),Dua Et (Ağlama 2),False
+Punch 1,Punch 1,Punch 1,False
+Punch (Angry),Punch (Angry),Punch (Kızgın),False
+Punch (Yandere),Punch (Yandere),Punch (Yandere),False
+Rub (Mascot),Rub (Mascot),Rub (Maskot),False
+Salute (Energetic),Salute (Energetic),Selam (Enerjik),False
+Salute (Serious),Salute (Serious),Selam (Ciddi),False
+Salute (Slow),Salute (Slow),Selam (Yavaş),False
+Sparkler 1,Sparkler 1,Şimşek 1,False
+Stinky 1,Stinky 1,Stinky 1,False
+Stinky 2,Stinky 2,Stinky 2,False

@@ -117,7 +117,6 @@ Trash Bin,Trash Bin,ゴミ箱,True
 TrashTuber Idle,TrashTuber Idle,TrashTuber 待機,True
 TrashTuber Talk,TrashTuber Talk,TrashTuber トーク,True
 TrashTuber Yap,TrashTuber Yap,TrashTuber おしゃべり,True
-Cheers,Cheers,乾杯,True
 Dance 1,Dance 1,ダンス 1,True
 Dance (Caramelldansen),Dance (Caramelldansen),ダンス（キャラメルダンセン）,True
 Dance (Helltaker),Dance (Helltaker),ダンス（ヘルテイカー）,True
@@ -238,3 +237,42 @@ Sick,Sick,気持ち悪い,False
 Sick (Bed),Sick (Bed),シック(ベッド),False
 Sweat (Wipe1),Sweat (Wipe1),スウェット(Wipe1),False
 Sweat (Wipe2),Sweat (Wipe2),スウェット(Wipe2),False
+Broom,Broom,ほうき,False
+Cheers (Beer),Cheers (Beer),Cheers(ビール),False
+Cheers (Champagne),Cheers (Champagne),Cheers(シャンパン),False
+Clap 1,Clap 1,拍手1,False
+Clap 2,Clap 2,拍手2,False
+Clap 3,Clap 3,拍手3,False
+Clean,Clean,清潔,False
+Cozy (Cup Idle),Cozy (Cup Idle),コージー(カップアイドル),False
+Cozy (Cup Talk),Cozy (Cup Talk),コージー(カップトーク),False
+Cozy (Cup Yap),Cozy (Cup Yap),コージー(カップ・ヤップ),False
+Cozy (Mug Idle),Cozy (Mug Idle),コージー(マグアイドル),False
+Cozy (Mug Talk),Cozy (Mug Talk),コージー(マグトーク),False
+Cozy (Mug Yap),Cozy (Mug Yap),居心地のいい(マグヤップ),False
+Cozy (Gingerbread),Cozy (Gingerbread),コージー(ジンジャーブレッド),False
+Cozy (Mascot),Cozy (Mascot),コージー(マスコット),False
+Eat (Gingerbread),Eat (Gingerbread),食べる(ジンジャーブレッド),False
+Gift 4,Gift 4,ギフト4,False
+Gift 5,Gift 5,ギフト5,False
+New Year (Banner),New Year (Banner),新年(バナー),False
+Poor (Coin Purse 1),Poor (Coin Purse 1),貧しい(コインパース1),False
+Poor (Coin Purse 2),Poor (Coin Purse 2),貧しい(コインパース2),False
+Poor (Wallet 1),Poor (Wallet 1),貧しい(ウォレット1),False
+Poor (Wallet 2),Poor (Wallet 2),貧しい(ウォレット2),False
+Pray 1,Pray 1,祈り1,False
+Pray 2,Pray 2,祈り2,False
+Pray (Bless 1),Pray (Bless 1),祈れ(祝福1),False
+Pray (Bless 2),Pray (Bless 2),祈れ(祝福2),False
+Pray (Cry 1),Pray (Cry 1),祈れ(Cry 1),False
+Pray (Cry 2),Pray (Cry 2),祈れ(Cry 2),False
+Punch 1,Punch 1,パンチ1,False
+Punch (Angry),Punch (Angry),パンチ(怒り),False
+Punch (Yandere),Punch (Yandere),パンチ(ヤンデレ),False
+Rub (Mascot),Rub (Mascot),Rub(マスコット),False
+Salute (Energetic),Salute (Energetic),敬礼(エネルギッシュ),False
+Salute (Serious),Salute (Serious),敬礼(真剣),False
+Salute (Slow),Salute (Slow),敬礼(ゆっくり),False
+Sparkler 1,Sparkler 1,スパークラー1,False
+Stinky 1,Stinky 1,Stinky 1,False
+Stinky 2,Stinky 2,スティンキー2,False

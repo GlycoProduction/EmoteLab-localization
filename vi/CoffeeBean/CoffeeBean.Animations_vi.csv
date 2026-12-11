@@ -117,7 +117,6 @@ Trash Bin,Trash Bin,Thùng rác,False
 TrashTuber Idle,TrashTuber Idle,TrashTuber (Chờ),False
 TrashTuber Talk,TrashTuber Talk,TrashTuber (Nói),False
 TrashTuber Yap,TrashTuber Yap,TrashTuber (Lảm nhảm),False
-Cheers,Cheers,Cạn ly,False
 Dance 1,Dance 1,Nhảy 1,False
 Dance (Caramelldansen),Dance (Caramelldansen),Nhảy (Caramelldansen),False
 Dance (Helltaker),Dance (Helltaker),Nhảy (Helltaker),False
@@ -238,3 +237,42 @@ Sick,Sick,Bị ốm,False
 Sick (Bed),Sick (Bed),Bị ốm nằm giường,False
 Sweat (Wipe1),Sweat (Wipe1),Lau mồ hôi 1,False
 Sweat (Wipe2),Sweat (Wipe2),Lau mồ hôi 2,False
+Broom,Broom,Chổi,False
+Cheers (Beer),Cheers (Beer),Cheers (Bia),False
+Cheers (Champagne),Cheers (Champagne),Cheers (Champagne),False
+Clap 1,Clap 1,Vỗ tay 1,False
+Clap 2,Clap 2,Vỗ tay 2,False
+Clap 3,Clap 3,Vỗ tay 3,False
+Clean,Clean,Sạch sẽ,False
+Cozy (Cup Idle),Cozy (Cup Idle),Ấm áp (Cup Idle),False
+Cozy (Cup Talk),Cozy (Cup Talk),Ấm cúng (Trò chuyện về cốc cà phê),False
+Cozy (Cup Yap),Cozy (Cup Yap),Cozy (Cup Yap),False
+Cozy (Mug Idle),Cozy (Mug Idle),Ấm cúng (Mug Idle),False
+Cozy (Mug Talk),Cozy (Mug Talk),Cozy (Trò chuyện về Cốc Cà Nghê),False
+Cozy (Mug Yap),Cozy (Mug Yap),Cozy (Mug Yap),False
+Cozy (Gingerbread),Cozy (Gingerbread),Cozy (Bánh gừng),False
+Cozy (Mascot),Cozy (Mascot),Cozy (Linh vật),False
+Eat (Gingerbread),Eat (Gingerbread),Ăn (bánh gừng),False
+Gift 4,Gift 4,Quà tặng 4,False
+Gift 5,Gift 5,Quà tặng 5,False
+New Year (Banner),New Year (Banner),Năm mới (Banner),False
+Poor (Coin Purse 1),Poor (Coin Purse 1),Nghèo (Túi tiền xu 1),False
+Poor (Coin Purse 2),Poor (Coin Purse 2),Poor (Coin Purse 2),False
+Poor (Wallet 1),Poor (Wallet 1),Nghèo (Ví 1),False
+Poor (Wallet 2),Poor (Wallet 2),Nghèo (Ví 2),False
+Pray 1,Pray 1,Cầu nguyện 1,False
+Pray 2,Pray 2,Cầu nguyện 2,False
+Pray (Bless 1),Pray (Bless 1),Cầu nguyện (Ban phước 1),False
+Pray (Bless 2),Pray (Bless 2),Cầu nguyện (Blesson 2),False
+Pray (Cry 1),Pray (Cry 1),Cầu nguyện (Khóc 1),False
+Pray (Cry 2),Pray (Cry 2),Cầu nguyện (Khóc 2),False
+Punch 1,Punch 1,Đục 1,False
+Punch (Angry),Punch (Angry),Đấm (Giận dữ),False
+Punch (Yandere),Punch (Yandere),Đấm (Yandere),False
+Rub (Mascot),Rub (Mascot),Rub (Linh vật),False
+Salute (Energetic),Salute (Energetic),Chào (Năng lượng),False
+Salute (Serious),Salute (Serious),Chào (Nghiêm túc),False
+Salute (Slow),Salute (Slow),Chào (Chậm),False
+Sparkler 1,Sparkler 1,Sparkler 1,False
+Stinky 1,Stinky 1,Stinky 1,False
+Stinky 2,Stinky 2,Stinky 2,False
