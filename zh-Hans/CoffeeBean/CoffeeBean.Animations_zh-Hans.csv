@@ -222,10 +222,10 @@ Bongo (Frame RightHand),Bongo (Frame RightHand),拍桌(右手帧),True
 Bongo (Smooth),Bongo (Smooth),拍桌(平滑),True
 Book (Blush),Book (Blush),书(脸红),True
 Book (Read),Book (Read),书(阅读),True
-Cauldron (Magic1),Cauldron (Magic1),锅(魔法1),True
-Cauldron (Magic2),Cauldron (Magic2),锅(魔法2),True
-Cauldron (Stir1),Cauldron (Stir1),锅(搅拌1),True
-Cauldron (Stir2),Cauldron (Stir2),锅(搅拌2),True
+Cauldron (Magic1),Cauldron (Magic1),锅(魔法 1),True
+Cauldron (Magic2),Cauldron (Magic2),锅(魔法 2),True
+Cauldron (Stir1),Cauldron (Stir1),锅(搅拌 1),True
+Cauldron (Stir2),Cauldron (Stir2),锅(搅拌 2),True
 Draw (Angry),Draw (Angry),画画(生气),True
 Draw (Normal),Draw (Normal),画画(普通),True
 Draw (Tired),Draw (Tired),画画(疲惫),True
@@ -237,42 +237,42 @@ Sick,Sick,生病,True
 Sick (Bed),Sick (Bed),生病(床),True
 Sweat (Wipe1),Sweat (Wipe1),汗水(擦1),True
 Sweat (Wipe2),Sweat (Wipe2),汗水(擦2),True
-Broom,Broom,扫帚,False
-Cheers (Beer),Cheers (Beer),干杯（啤酒）,False
-Cheers (Champagne),Cheers (Champagne),干杯（香槟）,False
-Clap 1,Clap 1,拍手 1,False
-Clap 2,Clap 2,拍手 2,False
-Clap 3,Clap 3,拍手3,False
-Clean,Clean,干净,False
-Cozy (Cup Idle),Cozy (Cup Idle),舒适（杯子闲置）,False
-Cozy (Cup Talk),Cozy (Cup Talk),舒适（杯谈）,False
-Cozy (Cup Yap),Cozy (Cup Yap),舒适（雅浦杯）,False
-Cozy (Mug Idle),Cozy (Mug Idle),舒适（马克杯闲置）,False
-Cozy (Mug Talk),Cozy (Mug Talk),舒适（Mug Talk）,False
-Cozy (Mug Yap),Cozy (Mug Yap),舒适（Mug Yap）,False
-Cozy (Gingerbread),Cozy (Gingerbread),舒适（姜饼）,False
-Cozy (Mascot),Cozy (Mascot),Cozy（吉祥物）,False
-Eat (Gingerbread),Eat (Gingerbread),吃（姜饼）,False
-Gift 4,Gift 4,礼物4,False
-Gift 5,Gift 5,礼物 5,False
-New Year (Banner),New Year (Banner),新年（横幅）,False
-Poor (Coin Purse 1),Poor (Coin Purse 1),穷人（钱袋1）,False
-Poor (Coin Purse 2),Poor (Coin Purse 2),穷人（钱袋2）,False
-Poor (Wallet 1),Poor (Wallet 1),穷（钱包1）,False
-Poor (Wallet 2),Poor (Wallet 2),穷（钱包2）,False
-Pray 1,Pray 1,祷告1,False
-Pray 2,Pray 2,祈祷2,False
-Pray (Bless 1),Pray (Bless 1),祈祷（祝福1）,False
-Pray (Bless 2),Pray (Bless 2),祈祷（祝福2）,False
-Pray (Cry 1),Pray (Cry 1),祈祷（Cry 1）,False
-Pray (Cry 2),Pray (Cry 2),祈祷（Cry 2）,False
-Punch 1,Punch 1,拳头1,False
-Punch (Angry),Punch (Angry),拳击（愤怒）,False
-Punch (Yandere),Punch (Yandere),Punch（病娇）,False
-Rub (Mascot),Rub (Mascot),Rub（吉祥物）,False
-Salute (Energetic),Salute (Energetic),敬礼（充满活力）,False
-Salute (Serious),Salute (Serious),敬礼（严肃）,False
-Salute (Slow),Salute (Slow),敬礼（慢速）,False
-Sparkler 1,Sparkler 1,Sparkler 1,False
-Stinky 1,Stinky 1,臭1,False
-Stinky 2,Stinky 2,臭2,False
+Broom,Broom,扫帚,True
+Cheers (Beer),Cheers (Beer),干杯（啤酒）,True
+Cheers (Champagne),Cheers (Champagne),干杯（香槟）,True
+Clap 1,Clap 1,鼓掌 1,True
+Clap 2,Clap 2,鼓掌 2,True
+Clap 3,Clap 3,鼓掌3,True
+Clean,Clean,打扫,True
+Cozy (Cup Idle),Cozy (Cup Idle),舒适（茶/咖啡杯 闲置）,True
+Cozy (Cup Talk),Cozy (Cup Talk),舒适（茶/咖啡杯 说话）,True
+Cozy (Cup Yap),Cozy (Cup Yap),舒适（茶/咖啡杯 说教）,True
+Cozy (Mug Idle),Cozy (Mug Idle),舒适（马克杯 闲置）,True
+Cozy (Mug Talk),Cozy (Mug Talk),舒适（马克杯 说话）,True
+Cozy (Mug Yap),Cozy (Mug Yap),舒适（马克杯 说教）,True
+Cozy (Gingerbread),Cozy (Gingerbread),舒适（姜饼）,True
+Cozy (Mascot),Cozy (Mascot),舒适（吉祥物）,True
+Eat (Gingerbread),Eat (Gingerbread),吃（姜饼）,True
+Gift 4,Gift 4,礼物 4,True
+Gift 5,Gift 5,礼物 5,True
+New Year (Banner),New Year (Banner),新年（横幅）,True
+Poor (Coin Purse 1),Poor (Coin Purse 1),穷（钱袋 1）,True
+Poor (Coin Purse 2),Poor (Coin Purse 2),穷（钱袋 2）,True
+Poor (Wallet 1),Poor (Wallet 1),穷（钱包 1）,True
+Poor (Wallet 2),Poor (Wallet 2),穷（钱包 2）,True
+Pray 1,Pray 1,祈祷 1,True
+Pray 2,Pray 2,祈祷 2,True
+Pray (Bless 1),Pray (Bless 1),祈祷（祝福 1）,True
+Pray (Bless 2),Pray (Bless 2),祈祷（祝福 2）,True
+Pray (Cry 1),Pray (Cry 1),祈祷（Cry 1）,True
+Pray (Cry 2),Pray (Cry 2),祈祷（Cry 2）,True
+Punch 1,Punch 1,捶打 1,True
+Punch (Angry),Punch (Angry),捶打（生气）,True
+Punch (Yandere),Punch (Yandere),捶打（病娇）,True
+Rub (Mascot),Rub (Mascot),揉（吉祥物）,True
+Salute (Energetic),Salute (Energetic),敬礼（活力）,True
+Salute (Serious),Salute (Serious),敬礼（严肃）,True
+Salute (Slow),Salute (Slow),敬礼（慢速）,True
+Sparkler 1,Sparkler 1,烟花棒 1,True
+Stinky 1,Stinky 1,难闻 1,True
+Stinky 2,Stinky 2,难闻 2,True
