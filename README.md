@@ -20,8 +20,8 @@ Thank you for helping translate [EmoteLab](https://emotelab.app/). This reposito
 <td align="center" valign="top"><a href="https://github.com/LianelaSky"><img src="https://github.com/LianelaSky.png?size=128" width="128" height="128" alt="@LianelaSky"/></a><br/><a href="https://github.com/LianelaSky"><sub><b>@LianelaSky</b></sub></a><br/><sub><code>es</code></sub></td>
 <td align="center" valign="top"><a href="https://github.com/melissaids"><img src="https://github.com/melissaids.png?size=128" width="128" height="128" alt="@melissaids"/></a><br/><a href="https://github.com/melissaids"><sub><b>@melissaids</b></sub></a><br/><sub><code>fr</code></sub></td>
 <td align="center" valign="top"><a href="https://github.com/Nguyenidkskibidi"><img src="https://github.com/Nguyenidkskibidi.png?size=128" width="128" height="128" alt="@Nguyenidkskibidi"/></a><br/><a href="https://github.com/Nguyenidkskibidi"><sub><b>@Nguyenidkskibidi</b></sub></a><br/><sub><code>vi</code></sub></td>
+<td align="center" valign="top"><a href="https://github.com/notyvenys"><img src="https://github.com/notyvenys.png?size=128" width="128" height="128" alt="@notyvenys"/></a><br/><a href="https://github.com/notyvenys"><sub><b>@notyvenys</b></sub></a><br/><sub><code>pt-br</code></sub></td>
 <td align="center" valign="top"><a href="https://github.com/poUiiU"><img src="https://github.com/poUiiU.png?size=128" width="128" height="128" alt="@poUiiU"/></a><br/><a href="https://github.com/poUiiU"><sub><b>@poUiiU</b></sub></a><br/><sub><code>ko</code></sub></td>
-<td align="center" valign="top"><a href="https://github.com/staremii"><img src="https://github.com/staremii.png?size=128" width="128" height="128" alt="@staremii"/></a><br/><a href="https://github.com/staremii"><sub><b>@staremii</b></sub></a><br/><sub><code>pt-br</code></sub></td>
 </tr>
 </tbody>
 </table>
