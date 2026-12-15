@@ -281,3 +281,4 @@ MainMenu.Settings.Migrate.Result,"Copied: {0}; Skipped: {1};Failed: {2}.
 See the log for more details. You can also migrate the files manually by directly copying.","Скопійовано: {0}; Пропущено: {1}; Не вдалося: {2}. 
 Дивіться журнал для детальнішої інформації. Ви також можете мігрувати файли вручну, копіюючи їх безпосередньо.",False
 MainMenu.Settings.Migrate.Abort,Migration was aborted. Nothing was copied. See the log for more details.,Міграцію було скасовано. Нічого не скопійовано. Дивіться журнал для детальнішої інформації.,False
+MainMenu.Settings.Migrate.MigrateDataButton,Migrate Data,Міграція даних,False

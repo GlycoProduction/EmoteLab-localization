@@ -117,7 +117,6 @@ Trash Bin,Trash Bin,쓰레기통,False
 TrashTuber Idle,TrashTuber Idle,TrashTuber 유휴 상태,False
 TrashTuber Talk,TrashTuber Talk,TrashTuber 토크,False
 TrashTuber Yap,TrashTuber Yap,TrashTuber 얍,False
-Cheers,Cheers,건배,False
 Dance 1,Dance 1,댄스 1,False
 Dance (Caramelldansen),Dance (Caramelldansen),댄스(카라멜단센),False
 Dance (Helltaker),Dance (Helltaker),댄스(헬테이커),False
@@ -238,3 +237,42 @@ Sick,Sick,아프다,False
 Sick (Bed),Sick (Bed),병든 (침대),False
 Sweat (Wipe1),Sweat (Wipe1),땀 (Wipe1),False
 Sweat (Wipe2),Sweat (Wipe2),땀 (Wipe2),False
+Broom,Broom,빗자루,False
+Cheers (Beer),Cheers (Beer),Cheers (맥주),False
+Cheers (Champagne),Cheers (Champagne),Cheers (샴페인),False
+Clap 1,Clap 1,박수 1,False
+Clap 2,Clap 2,박수 2,False
+Clap 3,Clap 3,박수 3,False
+Clean,Clean,깨끗이,False
+Cozy (Cup Idle),Cozy (Cup Idle),코지 (컵 대기 중),False
+Cozy (Cup Talk),Cozy (Cup Talk),코지 (컵 토크),False
+Cozy (Cup Yap),Cozy (Cup Yap),코지 (컵 얍),False
+Cozy (Mug Idle),Cozy (Mug Idle),아늑함 (머그 유휴),False
+Cozy (Mug Talk),Cozy (Mug Talk),아늑함 (머그 토크),False
+Cozy (Mug Yap),Cozy (Mug Yap),아늑함 (머그야프),False
+Cozy (Gingerbread),Cozy (Gingerbread),코지 (진저브레드),False
+Cozy (Mascot),Cozy (Mascot),코지 (마스코트),False
+Eat (Gingerbread),Eat (Gingerbread),먹다 (진저브레드),False
+Gift 4,Gift 4,선물 4,False
+Gift 5,Gift 5,선물 5,False
+New Year (Banner),New Year (Banner),새해 (배너),False
+Poor (Coin Purse 1),Poor (Coin Purse 1),가난 (코인 퍼스 1),False
+Poor (Coin Purse 2),Poor (Coin Purse 2),가난한 (코인 퍼스 2),False
+Poor (Wallet 1),Poor (Wallet 1),가난함 (지갑 1),False
+Poor (Wallet 2),Poor (Wallet 2),가난 (지갑 2),False
+Pray 1,Pray 1,기도하기 1번,False
+Pray 2,Pray 2,기도 2,False
+Pray (Bless 1),Pray (Bless 1),기도하세요 (축복 1장),False
+Pray (Bless 2),Pray (Bless 2),기도하세요 (Bless 2),False
+Pray (Cry 1),Pray (Cry 1),기도하라 (Cry 1),False
+Pray (Cry 2),Pray (Cry 2),기도하세요 (Cry 2),False
+Punch 1,Punch 1,펀치 1,False
+Punch (Angry),Punch (Angry),펀치 (분노),False
+Punch (Yandere),Punch (Yandere),펀치 (얀데레),False
+Rub (Mascot),Rub (Mascot),러브 (마스코트),False
+Salute (Energetic),Salute (Energetic),경례 (에너지 넘치기),False
+Salute (Serious),Salute (Serious),경례 (진지함),False
+Salute (Slow),Salute (Slow),경례 (느림),False
+Sparkler 1,Sparkler 1,스파클러 1,False
+Stinky 1,Stinky 1,Stinky 1,False
+Stinky 2,Stinky 2,Stinky 2,False
