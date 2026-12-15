@@ -117,7 +117,6 @@ Trash Bin,Trash Bin,Odpadkový kôš,False
 TrashTuber Idle,TrashTuber Idle,TrashTuber Idle,False
 TrashTuber Talk,TrashTuber Talk,TrashTuber Talk,False
 TrashTuber Yap,TrashTuber Yap,TrashTuber Yap,False
-Cheers,Cheers,Na zdravie,False
 Dance 1,Dance 1,Tanec 1,False
 Dance (Caramelldansen),Dance (Caramelldansen),tanec (Caramelldansen),False
 Dance (Helltaker),Dance (Helltaker),Tanec (Helltaker),False
@@ -238,3 +237,42 @@ Sick,Sick,Chorý,False
 Sick (Bed),Sick (Bed),Sick (Bed),False
 Sweat (Wipe1),Sweat (Wipe1),Pot (Wipe1),False
 Sweat (Wipe2),Sweat (Wipe2),Pot (Wipe2),False
+Broom,Broom,Metla,False
+Cheers (Beer),Cheers (Beer),Na zdravie (pivo),False
+Cheers (Champagne),Cheers (Champagne),Na zdravie (šampanské),False
+Clap 1,Clap 1,Potlesk 1,False
+Clap 2,Clap 2,Potlesk 2,False
+Clap 3,Clap 3,Potlesk 3,False
+Clean,Clean,Čisté,False
+Cozy (Cup Idle),Cozy (Cup Idle),Pohodlné (Pohár na voľnobehu),False
+Cozy (Cup Talk),Cozy (Cup Talk),Útulné (Rozhovor o pohári),False
+Cozy (Cup Yap),Cozy (Cup Yap),Útulné (Cup Yap),False
+Cozy (Mug Idle),Cozy (Mug Idle),Pohodlné (Mug Idle),False
+Cozy (Mug Talk),Cozy (Mug Talk),Útulné (rozhovor s mugom),False
+Cozy (Mug Yap),Cozy (Mug Yap),Útulné (Mug Lawap),False
+Cozy (Gingerbread),Cozy (Gingerbread),Cozy (perník),False
+Cozy (Mascot),Cozy (Mascot),Cozy (maskot),False
+Eat (Gingerbread),Eat (Gingerbread),Jedz (perník),False
+Gift 4,Gift 4,Darček 4,False
+Gift 5,Gift 5,Darček 5,False
+New Year (Banner),New Year (Banner),Nový rok (Banner),False
+Poor (Coin Purse 1),Poor (Coin Purse 1),Chudobný (Peňaženka 1),False
+Poor (Coin Purse 2),Poor (Coin Purse 2),Chudobný (Peňaženka 2),False
+Poor (Wallet 1),Poor (Wallet 1),Chudobné (Peňaženka 1),False
+Poor (Wallet 2),Poor (Wallet 2),Chudobné (Peňaženka 2),False
+Pray 1,Pray 1,Modli sa 1,False
+Pray 2,Pray 2,Modli sa 2,False
+Pray (Bless 1),Pray (Bless 1),Modlite sa (Požehnajte 1),False
+Pray (Bless 2),Pray (Bless 2),Modlite sa (Požehnajte 2),False
+Pray (Cry 1),Pray (Cry 1),Modli sa (Plač 1),False
+Pray (Cry 2),Pray (Cry 2),Modli sa (Plač 2),False
+Punch 1,Punch 1,Úder 1,False
+Punch (Angry),Punch (Angry),Úder (nahnevaný),False
+Punch (Yandere),Punch (Yandere),Úder (Yandere),False
+Rub (Mascot),Rub (Mascot),Rub (maskot),False
+Salute (Energetic),Salute (Energetic),Salute (Energetický),False
+Salute (Serious),Salute (Serious),Pozdrav (vážne),False
+Salute (Slow),Salute (Slow),Salute (pomaly),False
+Sparkler 1,Sparkler 1,Prskavka 1,False
+Stinky 1,Stinky 1,Stinky 1,False
+Stinky 2,Stinky 2,Stinky 2,False

@@ -117,7 +117,6 @@ Trash Bin,Trash Bin,ถังขยะ,False
 TrashTuber Idle,TrashTuber Idle,ถังขยะไม่ได้ใช้งาน,False
 TrashTuber Talk,TrashTuber Talk,ถังขยะพูดคุย,False
 TrashTuber Yap,TrashTuber Yap,ถังขยะ ยัป,False
-Cheers,Cheers,ไชโย,False
 Dance 1,Dance 1,เต้นรำ 1,False
 Dance (Caramelldansen),Dance (Caramelldansen),เต้นรำ (คาราเมลแดนเซน),False
 Dance (Helltaker),Dance (Helltaker),เต้นรำ (เฮลเทคเกอร์),False
@@ -238,3 +237,42 @@ Sick,Sick,ป่วย,False
 Sick (Bed),Sick (Bed),ป่วย (เตียง),False
 Sweat (Wipe1),Sweat (Wipe1),เหงื่อ (เช็ดทําความสะอาด),False
 Sweat (Wipe2),Sweat (Wipe2),เหงื่อ (Wipe2),False
+Broom,Broom,ไม้กวาด,False
+Cheers (Beer),Cheers (Beer),เชียร์ส (เบียร์),False
+Cheers (Champagne),Cheers (Champagne),เชียร์ส (แชมเปญ),False
+Clap 1,Clap 1,ปรบมือ 1,False
+Clap 2,Clap 2,ปรบมือ 2,False
+Clap 3,Clap 3,ปรบมือ 3,False
+Clean,Clean,สะอาด,False
+Cozy (Cup Idle),Cozy (Cup Idle),Cozy (ถ้วยว่าง),False
+Cozy (Cup Talk),Cozy (Cup Talk),อบอุ่น (พูดคุยถ้วย),False
+Cozy (Cup Yap),Cozy (Cup Yap),โคซี่ (คัพ ยาป),False
+Cozy (Mug Idle),Cozy (Mug Idle),อบอุ่น (แก้วว่าง),False
+Cozy (Mug Talk),Cozy (Mug Talk),Cozy (พูดคุยเรื่องแก้ว),False
+Cozy (Mug Yap),Cozy (Mug Yap),โคซี่ (Mug Yap),False
+Cozy (Gingerbread),Cozy (Gingerbread),โคซี่ (ขนมปังขิง),False
+Cozy (Mascot),Cozy (Mascot),โคซี่ (มาสคอต),False
+Eat (Gingerbread),Eat (Gingerbread),กิน (ขนมปังขิง),False
+Gift 4,Gift 4,ของขวัญ 4,False
+Gift 5,Gift 5,ของขวัญ 5,False
+New Year (Banner),New Year (Banner),ปีใหม่ (แบนเนอร์),False
+Poor (Coin Purse 1),Poor (Coin Purse 1),Poor (กระเป๋าเหรียญ 1),False
+Poor (Coin Purse 2),Poor (Coin Purse 2),Poor (กระเป๋าเหรียญ 2),False
+Poor (Wallet 1),Poor (Wallet 1),ยากจน (กระเป๋าสตางค์ 1),False
+Poor (Wallet 2),Poor (Wallet 2),แย่ (กระเป๋าสตางค์ 2),False
+Pray 1,Pray 1,สวดมนต์ 1,False
+Pray 2,Pray 2,อธิษฐาน 2,False
+Pray (Bless 1),Pray (Bless 1),อธิษฐาน (ขอพร 1),False
+Pray (Bless 2),Pray (Bless 2),อธิษฐาน (ขอพร 2),False
+Pray (Cry 1),Pray (Cry 1),อธิษฐาน (ร้องไห้ 1),False
+Pray (Cry 2),Pray (Cry 2),อธิษฐาน (ร้องไห้ 2),False
+Punch 1,Punch 1,ต่อช 1,False
+Punch (Angry),Punch (Angry),หมัด (โกรธ),False
+Punch (Yandere),Punch (Yandere),พันช์ (ยันเดเร),False
+Rub (Mascot),Rub (Mascot),รับ (มาสคอต),False
+Salute (Energetic),Salute (Energetic),การเคารพ (มีพลัง),False
+Salute (Serious),Salute (Serious),การเคารพ (จริงจัง),False
+Salute (Slow),Salute (Slow),การเคารพ (ช้า),False
+Sparkler 1,Sparkler 1,สปาร์คเลอร์ 1,False
+Stinky 1,Stinky 1,Stinky 1,False
+Stinky 2,Stinky 2,Stinky 2,False
