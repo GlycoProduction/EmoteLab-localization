@@ -281,3 +281,4 @@ MainMenu.Settings.Migrate.Result,"Copied: {0}; Skipped: {1};Failed: {2}.
 See the log for more details. You can also migrate the files manually by directly copying.","Kopyalandı: {0}; Atlandı: {1}; Başarısız oldu: {2}. 
 Daha fazla ayrıntı için günlüğüne bakın. Dosyaları doğrudan kopyalayarak manuel olarak da taşıyabilirsiniz.",False
 MainMenu.Settings.Migrate.Abort,Migration was aborted. Nothing was copied. See the log for more details.,Göç iptal edildi. Hiçbir şey kopyalanmadı. Daha fazla detay için günlüğüne bakınız.,False
+MainMenu.Settings.Migrate.MigrateDataButton,Migrate Data,Verileri Taşı,False
